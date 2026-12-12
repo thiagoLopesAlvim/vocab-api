@@ -4,9 +4,10 @@ API (Backend For Frontend) em **Node.js + Express 5** que retorna palavras em in
 
 ## 🔗 Links do Projeto
 
-- **Repositório da API:** `https://github.com/thiagoLopesAlvim/vocab-api`
-- **Endpoint público (`/ask`):** `https://vocab-api-fiap.onrender.com/ask` *(ou `https://vocab-api-fiap.vercel.app/ask`)*
-- **Repositório do Front-end (WordWise):** `https://github.com/thiagoLopesAlvim/vocab-app`
+- **Repositório da API:** [https://github.com/thiagoLopesAlvim/vocab-api](https://github.com/thiagoLopesAlvim/vocab-api)
+- **Endpoint público publicado:** [https://thiagolopesalvim.github.io/vocab-api/ask.json](https://thiagolopesalvim.github.io/vocab-api/ask.json) *(também compatível com Render/Vercel em `/ask`)*
+- **Front-end publicado (WordWise):** [https://thiagolopesalvim.github.io/vocab-app/](https://thiagolopesalvim.github.io/vocab-app/)
+- **Repositório do Front-end:** [https://github.com/thiagoLopesAlvim/vocab-app](https://github.com/thiagoLopesAlvim/vocab-app)
 
 ## ✨ Funcionalidades
 
