@@ -128,6 +128,8 @@ vocab-api/
 └── vercel.json             # Configuração de rewrites para Vercel
 ```
 
-## 👨‍💻 Autor
+## 👨‍💻 Integrantes do Grupo
 
 - **Thiago Lopes Alvim** — GitHub: [@thiagoLopesAlvim](https://github.com/thiagoLopesAlvim)
+- **Vitor Hugo de Souza Mascarenhas** — **RM371243**
+- **Karine Haubert Cagliari** — **RM373548**
