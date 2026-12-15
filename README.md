@@ -130,6 +130,6 @@ vocab-api/
 
 ## 👨‍💻 Integrantes do Grupo
 
-- **Thiago Lopes Alvim** — GitHub: [@thiagoLopesAlvim](https://github.com/thiagoLopesAlvim)
+- **Thiago Lopes Alvim** — **RM373201**
 - **Vitor Hugo de Souza Mascarenhas** — **RM371243**
 - **Karine Haubert Cagliari** — **RM373548**
